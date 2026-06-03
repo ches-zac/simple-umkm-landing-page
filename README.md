@@ -2,7 +2,7 @@
 
 Template landing page sederhana untuk usaha, UMKM, dan personal branding menggunakan HTML dan Tailwind CSS.
 
-Template ini digunakan dalam workshop **"Membuat Landing Page UMKM dengan HTML dan Tailwind CSS"**.
+Template ini digunakan dalam workshop **"Membuat Landing Page UMKM dengan HTML dan Tailwind CSS"** yang diselenggarakan oleh STARA.
 
 ---
 
@@ -22,6 +22,21 @@ Template ini digunakan dalam workshop **"Membuat Landing Page UMKM dengan HTML d
   * UMKM lainnya
 
 ---
+## Struktur Repository
+.
+├── index.html
+├── README.md
+└── assets/
+
+
+Keterangan
+
+* `index.html` → Halaman utama landing page.
+* `README.md` → Dokumentasi penggunaan template.
+* `assets/` → Folder untuk menyimpan gambar, logo, dan aset lainnya yang digunakan pada website.
+
+Peserta dapat menambahkan gambar produk, logo usaha, atau foto bisnis ke dalam folder `assets/` kemudian menggunakannya pada halaman website.
+---
 
 ## Struktur Halaman
 
@@ -39,15 +54,9 @@ Template ini terdiri dari beberapa bagian:
 
 ## Cara Menggunakan
 
-Cukup buka file:
-
-```text
-index.html
-```
-
-menggunakan browser.
-
-Tidak memerlukan server atau instalasi tambahan.
+1. Cukup buka file: index.html
+2. Menggunakan browser.
+3. Tidak memerlukan server atau instalasi tambahan.
 
 ---
 
@@ -63,19 +72,13 @@ Tidak memerlukan server atau instalasi tambahan.
    * Folder: /root
 5. Klik Save.
 
-Setelah beberapa saat website akan tersedia melalui URL:
-
-```text
-https://username.github.io/nama-repository
-```
+Setelah beberapa saat website akan tersedia melalui URL: https://username.github.io/nama-repository
 
 ---
-
 ## Teknologi
 
 * HTML
 * Tailwind CSS (CDN)
-
 ---
 
 ## Lisensi
