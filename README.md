@@ -52,27 +52,47 @@ Template ini terdiri dari beberapa bagian:
 
 ---
 
-## Cara Menggunakan
+## Cara Menggunakan Template
 
-1. Cukup buka file: index.html
-2. Menggunakan browser.
-3. Tidak memerlukan server atau instalasi tambahan.
+1. Gunakan Template Repository
+Klik tombol Use this template pada halaman repository GitHub.
+Pilih: Create a new repository
+Beri nama repository sesuai keinginan
+Klik Create repository
+GitHub akan membuat salinan project ke akun GitHub Anda.
 
----
+2. Edit Isi Landing Page
+Buka file:
+index.html
+Kemudian ubah isi sesuai kebutuhan
+Folder gambar dapat disimpan pada: assets/
+
+3. Upload Perubahan
+Setelah selesai melakukan perubahan:
+Commit perubahan
+Push ke repository GitHub
+
+Atau gunakan fitur Edit File langsung dari GitHub.
 
 ## Publish ke GitHub Pages
 
-1. Buat repository baru di GitHub.
-2. Upload seluruh file proyek.
-3. Buka menu Settings → Pages.
-4. Pada bagian Source pilih:
+1. Buka Settings
+Masuk ke menu: Settings → Pages
 
-   * Deploy from a branch
-   * Branch: main
-   * Folder: /root
-5. Klik Save.
+2. Aktifkan GitHub Pages
+Pada bagian Source pilih: Deploy from a branch
+Kemudian pilih:
+Branch: main
+Folder: /root
 
-Setelah beberapa saat website akan tersedia melalui URL: https://username.github.io/nama-repository
+Klik Save.
+
+3. Akses Website
+Tunggu beberapa saat hingga proses deployment selesai.
+Website akan tersedia pada alamat: https://username.github.io/nama-repository
+
+Contoh:
+https://username.github.io/toko-kue-saya
 
 ---
 ## Teknologi
