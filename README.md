@@ -54,45 +54,67 @@ Template ini terdiri dari beberapa bagian:
 
 ## Cara Menggunakan Template
 
-1. Gunakan Template Repository
-Klik tombol Use this template pada halaman repository GitHub.
-Pilih: Create a new repository
-Beri nama repository sesuai keinginan
-Klik Create repository
-GitHub akan membuat salinan project ke akun GitHub Anda.
+# 1. Gunakan Template Repository
+- Klik tombol **Use this template** pada halaman repository GitHub.
+- Pilih: Create a new repository
+- Beri nama repository sesuai keinginan
+- Klik **Create repository**. GitHub akan membuat salinan project ke akun GitHub Anda.
 
-2. Edit Isi Landing Page
-Buka file:
-index.html
-Kemudian ubah isi sesuai kebutuhan
-Folder gambar dapat disimpan pada: assets/
+# 2. Salin URL Repository
+- Buka repository yang baru dibuat.
+- Klik tombol **Code** lalu salin URL repository.
+- Contoh: https://github.com/username/toko-kue-saya.git
 
-3. Upload Perubahan
-Setelah selesai melakukan perubahan:
-Commit perubahan
-Push ke repository GitHub
+# 3. Clone Repository ke Komputer
+- Buka Visual Studio Code.
+- Tekan: Ctrl + Shift + P
+- Cari: Git: Clone
+- Tempel URL repository yang telah disalin.
+- Pilih folder penyimpanan project.
+- Setelah proses selesai, klik: Open
 
-Atau gunakan fitur Edit File langsung dari GitHub.
+# 4. Edit Isi Landing Page
+- Buka file: index.html
+- Kemudian ubah isi sesuai kebutuhan
+- Gambar dapat disimpan pada folder: assets/
+
+# 5. Melihat Hasil Website
+- Install extension: Live Server
+- Kemudian klik kanan pada file: index.html
+- Pilih: Open with Live Server
+- Website akan terbuka di browser dan otomatis diperbarui setiap kali file disimpan.
+
+atau 
+
+- Klik ctrl + f5 atau buka menu "Run" -> dan klik "Run without debugging"
+- website akan bisa ditampilkan di browser secara lokal
+
+
+# 6. Upload Perubahan ke GitHub
+- Buka menu Source Control pada Visual Studio Code.
+- Kemudian tulis pesan commit
+- Klik Commit
+- Klik Sync Changes atau Push
+- Perubahan akan tersimpan pada repository GitHub.
+
+---
 
 ## Publish ke GitHub Pages
 
-1. Buka Settings
-Masuk ke menu: Settings → Pages
+# 1. Buka Settings
+- Masuk ke menu: Settings → Pages
 
-2. Aktifkan GitHub Pages
-Pada bagian Source pilih: Deploy from a branch
-Kemudian pilih:
-Branch: main
-Folder: /root
+# 2. Aktifkan GitHub Pages
+- Pada bagian Source pilih: Deploy from a branch
+- Kemudian pilih:
+  Branch: main
+  Folder: /root
+- Klik Save.
 
-Klik Save.
-
-3. Akses Website
-Tunggu beberapa saat hingga proses deployment selesai.
-Website akan tersedia pada alamat: https://username.github.io/nama-repository
-
-Contoh:
-https://username.github.io/toko-kue-saya
+# 3. Akses Website
+- Tunggu beberapa saat hingga proses deployment selesai.
+- Website akan tersedia pada alamat: https://username.github.io/nama-repository
+- Contoh: https://username.github.io/toko-kue-saya
 
 ---
 ## Teknologi
